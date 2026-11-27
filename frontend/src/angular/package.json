@@ -10,7 +10,6 @@
     "test:watch": "vitest",
     "test:ci": "vitest run --coverage",
     "lint": "ng lint",
-    "e2e": "ng e2e",
     "prebuild": "rimraf ./dist && mkdirp ./dist",
     "postbuild": "npm run deploy",
     "predeploy": "rimraf ../../../backend/src/main/resources/static/*",
@@ -39,7 +38,7 @@
   "devDependencies": {
     "@analogjs/vite-plugin-angular": "^2.8.0",
     "@analogjs/vitest-angular": "^2.6.2",
-    "@angular-devkit/build-angular": "^22.0.1",
+    "@angular/build": "^22.2.2",
     "@angular-eslint/builder": "^22.0.0",
     "@angular-eslint/eslint-plugin": "^22.0.0",
     "@angular-eslint/eslint-plugin-template": "^22.0.0",
